@@ -1,0 +1,14 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 💬 Discord — community help & quick questions
+    url: https://discord.gg/wur3EgD6EA
+    about: The fastest way to get help, share what you made, and talk to other creators.
+  - name: 🛟 Support
+    url: https://vaideo.bot/support
+    about: All the ways to get help — Discord, GitHub, and email.
+  - name: 📖 Manual
+    url: https://github.com/vaideo-bot/manual
+    about: How every tab works. Press F1 in the app for the same help in context.
+  - name: 🔒 Security issue
+    url: https://github.com/vaideo-bot/app/security/policy
+    about: Please report vulnerabilities privately, not as a public issue.
