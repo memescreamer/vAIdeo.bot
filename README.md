@@ -11,6 +11,6 @@ Bug reports, crash reports, and feature requests for **vAIdeo.bot**, the local A
 - **[Support](https://vaideo.bot/support)** — all the ways to reach us.
 - **[Manual](https://github.com/vaideo-bot/manual)** — how every tab works (or press **F1** in the app).
 - **Email:** info@vaideo.bot
-- **Security:** please report vulnerabilities privately via the [security policy](https://github.com/vaideo-bot/app/security/policy), not a public issue.
+- **Security:** please report vulnerabilities privately to **security@vaideo.bot**, not a public issue.
 
 When you file a bug or crash, attaching your logs (**Settings → Support → Open Log Folder**) makes it far easier to help.

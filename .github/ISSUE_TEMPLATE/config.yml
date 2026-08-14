@@ -10,5 +10,5 @@ contact_links:
     url: https://github.com/vaideo-bot/manual
     about: How every tab works. Press F1 in the app for the same help in context.
   - name: 🔒 Security issue
-    url: https://github.com/vaideo-bot/app/security/policy
-    about: Please report vulnerabilities privately, not as a public issue.
+    url: mailto:security@vaideo.bot
+    about: Please report vulnerabilities privately by email, not as a public issue.
